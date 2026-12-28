@@ -182,7 +182,7 @@
   },
   {
    "id": "kenora-w",
-   "name": "Kenora to Red Lake (west)",
+   "name": "Kenora to Red Lake",
    "bbox": [
     -95.2,
     48.0,
@@ -197,7 +197,7 @@
   },
   {
    "id": "kenora-e",
-   "name": "Kenora to Red Lake (east)",
+   "name": "Dryden to Sioux Lookout",
    "bbox": [
     -92.6,
     48.0,
@@ -242,7 +242,7 @@
   },
   {
    "id": "farnorth-w-w",
-   "name": "Far North (west) (west)",
+   "name": "Far North 1 of 6 (west to east)",
    "bbox": [
     -95.2,
     52.0,
@@ -257,7 +257,7 @@
   },
   {
    "id": "farnorth-w-e-w",
-   "name": "Far North (west) (east) (west)",
+   "name": "Far North 2 of 6 (west to east)",
    "bbox": [
     -91.25,
     52.0,
@@ -272,7 +272,7 @@
   },
   {
    "id": "farnorth-w-e-e",
-   "name": "Far North (west) (east) (east)",
+   "name": "Far North 3 of 6 (west to east)",
    "bbox": [
     -89.28,
     52.0,
@@ -287,7 +287,7 @@
   },
   {
    "id": "farnorth-e-w-w",
-   "name": "Far North (east) (west) (west)",
+   "name": "Far North 4 of 6 (west to east)",
    "bbox": [
     -87.3,
     52.0,
@@ -302,7 +302,7 @@
   },
   {
    "id": "farnorth-e-w-e",
-   "name": "Far North (east) (west) (east)",
+   "name": "Far North 5 of 6 (west to east)",
    "bbox": [
     -85.32,
     52.0,
@@ -317,7 +317,7 @@
   },
   {
    "id": "farnorth-e-e",
-   "name": "Far North (east) (east)",
+   "name": "Far North 6 of 6 (west to east)",
    "bbox": [
     -83.35,
     52.0,
