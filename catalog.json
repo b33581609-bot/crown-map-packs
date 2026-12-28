@@ -269,6 +269,21 @@
     "roads": 64314800,
     "land": 3865081
    }
+  },
+  {
+   "id": "farnorth-w-e-e",
+   "name": "Far North (west) (east) (east)",
+   "bbox": [
+    -89.28,
+    52.0,
+    -87.3,
+    56.9
+   ],
+   "date": "2026-12-27",
+   "files": {
+    "roads": 64872193,
+    "land": 3456151
+   }
   }
  ]
 }
