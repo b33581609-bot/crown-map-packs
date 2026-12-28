@@ -29,6 +29,21 @@
     "roads": 42171130,
     "land": 7039889
    }
+  },
+  {
+   "id": "northwest",
+   "name": "Sault to Manitoulin",
+   "bbox": [
+    -85.2,
+    45.5,
+    -82.0,
+    47.6
+   ],
+   "date": "2026-12-27",
+   "files": {
+    "roads": 57946858,
+    "land": 7202351
+   }
   }
  ]
 }
