@@ -44,6 +44,51 @@
     "roads": 57946858,
     "land": 7202351
    }
+  },
+  {
+   "id": "algonquin",
+   "name": "Algonquin to Peterborough",
+   "bbox": [
+    -78.9,
+    44.0,
+    -77.0,
+    46.5
+   ],
+   "date": "2026-12-27",
+   "files": {
+    "roads": 72576095,
+    "land": 10445434
+   }
+  },
+  {
+   "id": "kingston",
+   "name": "Kingston to Renfrew",
+   "bbox": [
+    -77.0,
+    44.0,
+    -76.0,
+    46.5
+   ],
+   "date": "2026-12-27",
+   "files": {
+    "roads": 41842596,
+    "land": 3821499
+   }
+  },
+  {
+   "id": "ottawa",
+   "name": "Ottawa to Cornwall",
+   "bbox": [
+    -76.0,
+    44.0,
+    -74.3,
+    46.5
+   ],
+   "date": "2026-12-27",
+   "files": {
+    "roads": 68629399,
+    "land": 696016
+   }
   }
  ]
 }
