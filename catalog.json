@@ -164,6 +164,21 @@
     "roads": 7067681,
     "land": 309219
    }
+  },
+  {
+   "id": "thunderbay",
+   "name": "Thunder Bay to Geraldton",
+   "bbox": [
+    -90.0,
+    47.9,
+    -86.0,
+    50.5
+   ],
+   "date": "2026-12-27",
+   "files": {
+    "roads": 49395484,
+    "land": 10613198
+   }
   }
  ]
 }
