@@ -209,6 +209,21 @@
     "roads": 65085377,
     "land": 10478625
    }
+  },
+  {
+   "id": "jamesbay",
+   "name": "Moosonee and James Bay",
+   "bbox": [
+    -82.5,
+    49.2,
+    -79.4,
+    52.0
+   ],
+   "date": "2026-12-27",
+   "files": {
+    "roads": 47797311,
+    "land": 4431194
+   }
   }
  ]
 }
