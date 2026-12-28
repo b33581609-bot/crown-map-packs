@@ -149,6 +149,21 @@
     "roads": 87437887,
     "land": 911163
    }
+  },
+  {
+   "id": "cobourg",
+   "name": "Cobourg to Prince Edward",
+   "bbox": [
+    -78.9,
+    43.7,
+    -76.0,
+    44.0
+   ],
+   "date": "2026-12-27",
+   "files": {
+    "roads": 7067681,
+    "land": 309219
+   }
   }
  ]
 }
